@@ -1,0 +1,43 @@
+{
+  "name": "nft-contracts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rimraf cache artifacts",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:fuji": "hardhat run scripts/deploy.js --network fuji",
+    "deploy:avax": "hardhat run scripts/deploy.js --network avax",
+    "verify:fuji": "hardhat verify --network fuji",
+    "verify:avax": "hardhat verify --network avax",
+    "merkle:fase1": "node scripts/generateMerkle.js fase1.json",
+    "merkle:fase2": "node scripts/generateMerkle.js fase2.json",
+    "setmerkle:fase1": "node scripts/setMerkleRoot.js fase1.json",
+    "setmerkle:fase2": "node scripts/setMerkleRoot.js fase2.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AvaxCoolYeti/nft-contracts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AvaxCoolYeti/nft-contracts/issues"
+  },
+  "homepage": "https://github.com/AvaxCoolYeti/nft-contracts#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "dotenv": "^17.2.2",
+    "hardhat": "^2.26.3",
+    "rimraf": "^5.0.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "erc721a": "^4.3.0",
+    "keccak256": "^1.0.6",
+    "merkletreejs": "^0.6.0"
+  }
+}
